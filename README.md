@@ -1,16 +1,59 @@
-# modelSketchfab
+# Three.js Car Model Viewer
 
-"How To Import A Model From Sketchfab.com To Your Three.js Web App" YouTube tutorial project files https://youtu.be/f1RbD_wkGpc
+A web-based 3D car visualization built using Three.js and WebGL. The project renders a detailed car model in real time and allows users to explore it with interactive camera controls and realistic lighting.
 
-1. Download repository
-2. Install Parcel by typing the following command: npm install parcel -g
-3. Make sure to install dependencies: open project in VSCode -> open command line -> type: npm install
-4. Run Parcel by typing this command: npx parcel ./src/index.html
-5. Ctrl + left click on the address generated in the command line. Or open your browser and copy paste this address http://localhost:1234
-6. Have fun! :D
+Live Demo: https://carmodelviewer.netlify.app/
 
-Free HDRi pack
-https://www.maxroz.com/hdri
+## Features
 
-Model
-https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e
+- Real-time 3D rendering in the browser
+- Interactive camera controls
+- Realistic lighting and reflections
+- Texture mapping on 3D models
+- Organized and modular code structure
+
+## Tech Stack
+
+- Three.js
+- JavaScript (ES6)
+- WebGL
+- HTML5 and CSS3
+- Parcel
+
+## Installation and Run
+
+Clone the repository
+
+git clone https://github.com/vighnesh74/CarThreejs.git
+
+Go to the project folder
+
+cd CarThreejs
+
+Install dependencies
+
+npm install
+
+Run the project
+
+npm start
+
+Open in browser
+
+http://localhost:1234
+
+## Project Structure
+
+src/ – source code  
+static/ – models and textures  
+package.json – dependencies and scripts  
+README.md – documentation  
+
+## Purpose
+
+This project was built to learn and demonstrate 3D rendering on the web using Three.js, including working with models, textures, lighting, and camera controls.
+
+## Author
+
+Vighnesh  
+https://github.com/vighnesh74
